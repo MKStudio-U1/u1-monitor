@@ -4,7 +4,7 @@ Independent tactile dashboard for the Snapmaker U1 • Stream Deck for Windows
 
 ![U1 Monitor distribution candidate — simulated preview](overview-en.png)
 
-[Real hardware demonstration](https://youtu.be/6Dd1eKkq0JQ) · [Support site / Web de soporte](https://mkstudio-u1-monitor-support.curvedchina512.chatgpt.site/) · [Project entry / Proyecto](https://forum.snapmaker.com/t/u1-monitor-stream-deck-controls-for-u1/45545)
+[Real hardware demonstration](https://youtu.be/6Dd1eKkq0JQ) · [Support site / Web de soporte](https://mkstudio-u1.github.io/) · [Project entry / Proyecto](https://forum.snapmaker.com/t/u1-monitor-stream-deck-controls-for-u1/45545)
 
 ## English
 
@@ -41,7 +41,7 @@ Creé U1 Monitor para consultar mi impresora y acceder a los controles habituale
 
 ## Interface preview / Vista previa
 
-[Open the alternative interface gallery / Abrir la galería alternativa](https://mkstudio-u1-monitor-support.curvedchina512.chatgpt.site/) if the GitHub image CDN is unreachable. / Si no se ven las imágenes de GitHub, consulta la galería de la web de soporte.
+[Open the alternative interface gallery / Abrir la galería alternativa](https://mkstudio-u1.github.io/) if the GitHub image CDN is unreachable. / Si no se ven las imágenes de GitHub, consulta la galería de la web de soporte.
 
 These historical 1.9.2.11 previews are synthetic software renders, not photographs or evidence of hardware acceptance. / Estas vistas históricas de 1.9.2.11 son renderizados con datos sintéticos, no fotografías ni evidencia de aceptación física.
 
