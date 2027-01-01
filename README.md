@@ -34,11 +34,14 @@ Creé U1 Monitor para consultar mi impresora y acceder a los controles habituale
 
 ## Documentation / Documentación
 
+- [User guide and Wiki / Manual de usuario y wiki](https://github.com/MKStudio-U1/u1-monitor/wiki)
 - [Compatibility and status / Compatibilidad y estado](COMPATIBILITY.md)
 - [Safety, privacy and support / Seguridad, privacidad y soporte](SUPPORT.md)
 - [Development notes / Notas de desarrollo](CHANGELOG.md)
 
 ## Interface preview / Vista previa
+
+[Open the alternative interface gallery / Abrir la galería alternativa](https://mkstudio-u1-monitor-support.curvedchina512.chatgpt.site/) if the GitHub image CDN is unreachable. / Si no se ven las imágenes de GitHub, consulta la galería de la web de soporte.
 
 These historical 1.9.2.11 previews are synthetic software renders, not photographs or evidence of hardware acceptance. / Estas vistas históricas de 1.9.2.11 son renderizados con datos sintéticos, no fotografías ni evidencia de aceptación física.
 
