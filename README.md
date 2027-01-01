@@ -11,24 +11,24 @@ Independent tactile dashboard for the Snapmaker U1 • Stream Deck for Windows
 I built U1 Monitor so I could monitor my printer and access everyday controls without constantly switching between applications. It communicates with a compatible U1 over your trusted local network using Moonraker/Klipper, without requiring firmware modifications or a cloud relay.
 
 - Four toolheads, heated bed, filament status, print progress, ETA and printer alerts.
-- State-aware and confirmed heating, homing, movement, pause/resume and cancel controls.
+- State-aware and confirmed heating, homing, movement, pause/resume and cancel controls; read-only preparation-stage diagnostics.
 - Camera snapshots, configurable mosaics, light and optional completion chime.
 - Eight languages and dark, light and high-contrast themes.
 - Stream Deck Mobile Free and Pro layouts; expanded hardware compatibility in development.
 
-**Release status (30 December 2026):** 1.9.2.11 is a distribution candidate, not an available public release. The original demonstration shows the earlier 1.5.0.1 prototype on real hardware. Automated tests and supervised owner tests on earlier builds are not certification. Clean-install physical validation and Marketplace review remain pending. The intended Elgato release is free; no installer or source code is published here. Separate Companion (0.3.10), Mars and MiraBox (1.9.2.11) candidates are private betas with additional physical validation pending.
+**Development status (1 January 2027):** 1.9.2.14 is a private unified candidate, not an available public release. The original demonstration shows the earlier 1.5.0.1 prototype on real hardware. The Elgato build was updated on the creator's Windows setup without interrupting an active print; automated tests passed. Clean-install physical acceptance and Marketplace review remain pending. The intended Elgato release is free; no installer or source code is published here. Companion (0.3.13, core 1.9.2.14), Mars and MiraBox (1.9.2.14) remain private betas pending additional physical validation.
 
 ## Español
 
 Creé U1 Monitor para consultar mi impresora y acceder a los controles habituales sin cambiar continuamente de aplicación. Se comunica con una U1 compatible a través de la red local de confianza mediante Moonraker/Klipper, sin modificar el firmware ni depender de la nube.
 
 - Cuatro cabezales, cama, estado de filamento, progreso, tiempo estimado y avisos.
-- Controles condicionados por el estado y confirmaciones para temperatura, HOME, movimiento, pausa/reanudación y cancelación.
+- Controles condicionados por el estado y confirmaciones para temperatura, referenciado de ejes, movimiento, pausa/reanudación y cancelación; diagnóstico de las fases de preparación en solo lectura.
 - Capturas de cámara, mosaicos, luz y aviso sonoro opcional.
 - Ocho idiomas y temas oscuro, claro y alto contraste.
 - Diseños para Stream Deck Mobile Free y Pro; otras compatibilidades en desarrollo.
 
-**Estado (30 de diciembre de 2026):** 1.9.2.11 es un candidato de distribución, no una versión pública disponible. La demo original muestra el prototipo anterior 1.5.0.1 en hardware real. Las pruebas automáticas y físicas supervisadas en versiones anteriores no son una certificación. Quedan pendientes la aceptación física de instalación limpia y la revisión de Marketplace. La publicación prevista para Elgato será gratuita; aquí no se ofrecen instaladores ni código fuente. Companion (0.3.10), Mars y MiraBox (1.9.2.11) continúan como betas privadas con validación física adicional pendiente.
+**Estado (1 de enero de 2027):** 1.9.2.14 es un candidato privado unificado, no una versión pública disponible. La demo original muestra el prototipo anterior 1.5.0.1 en hardware real. La versión Elgato se actualizó en el equipo Windows del creador sin interrumpir una impresión activa y superó las pruebas automáticas. Quedan pendientes la aceptación física de instalación limpia y la revisión de Marketplace. La publicación prevista para Elgato será gratuita; aquí no se ofrecen instaladores ni código fuente. Companion (0.3.13, núcleo 1.9.2.14), Mars y MiraBox (1.9.2.14) continúan como betas privadas pendientes de validación física adicional.
 
 ![Vista del panel — render simulado](overview-es.png)
 
@@ -40,7 +40,7 @@ Creé U1 Monitor para consultar mi impresora y acceder a los controles habituale
 
 ## Interface preview / Vista previa
 
-These are synthetic software renders, not photographs or evidence of hardware acceptance. / Son renderizados de software con datos sintéticos, no fotografías ni evidencia de aceptación física.
+These historical 1.9.2.11 previews are synthetic software renders, not photographs or evidence of hardware acceptance. / Estas vistas históricas de 1.9.2.11 son renderizados con datos sintéticos, no fotografías ni evidencia de aceptación física.
 
 | Desktop / Escritorio | Filament / Filamento |
 |---|---|
